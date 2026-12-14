@@ -1,0 +1,20 @@
+{
+    "schema": 1,
+    "author": "benji-at",
+    "presets": [
+        {
+            "id": "pewdiepie-soviet-winter",
+            "name": "PewDiePie Soviet Winter",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/pewdiepie-soviet-winter",
+            "updatedAt": "2026-12-14T16:31:20Z",
+            "wallpaper": "presets/pewdiepie-soviet-winter/wallpaper.png",
+            "banner": "presets/pewdiepie-soviet-winter/banner.jpg",
+            "screenshots": [
+                "presets/pewdiepie-soviet-winter/screenshots/1-73712ab5.png"
+            ]
+        }
+    ]
+}

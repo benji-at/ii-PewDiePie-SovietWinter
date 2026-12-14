@@ -3,13 +3,18 @@
     "name": "PewDiePie Soviet Winter",
     "author": "benji-at",
     "description": "",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-73712ab5.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-14",
+            "notes": "patch"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-14",

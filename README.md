@@ -4,7 +4,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 
 ## Available Presets
 
-- **PewDiePie Soviet Winter** (`pewdiepie-soviet-winter`, v1.0.0)
+- **PewDiePie Soviet Winter** (`pewdiepie-soviet-winter`, v1.0.1)
 
 ## How to Install
 
